@@ -16,3 +16,6 @@ Fondos vacíos, sin personas, para poner detrás de vuestras grabaciones (croma 
 - `trueno1/2/3.wav`: truenos sueltos (lejano, cercano y muy lejano) para colocarlos a mano.
 
 Audio generado con Stable Audio en fal.ai.
+
+## Vídeos en bucle (`video/`)
+`*_loop.mp4`: 8 s, 1920×1080, 24 fps, sin cortes al repetirse (Kling 2.1 a partir de los fondos, cámara fija). Solo se mueven el fuego, las velas, el vapor y la lluvia. En el editor, ponedlos en bucle bajo vuestra grabación y añadid `audio/lluvia_truenos_10min.mp3`.
