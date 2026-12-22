@@ -102,12 +102,12 @@
   var css = document.createElement('style');
   css.id = 'odAppCss';
   css.textContent = [
+    'html.od-app body[data-device=phone]:is([data-mode=atlas],[data-mode=fracture]) #left:not(.open){transform:translateY(calc(100% + 140px))!important}',
     'html.od-app #odck,html.od-app .odck,html.od-app [data-od-cookies],',
     'html.od-app .pginvite,html.od-app a[href*="/api/auth"],html.od-app .gbtn,html.od-app .newsopt,',
     'html.od-app #odCafe,html.od-app #odcafeAcct,html.od-app .odcafe,html.od-app #odSignup,',
     'html.od-app #eInstall,html.od-app .betatag,html.od-app #mAppr,html.od-app #mSurg,html.od-app .h4soon,html.od-app #acctMenu [data-a=acct],',
     'html.od-app #odSave,html.od-app #odPdf,html.od-app #odPrint,html.od-app #odGate,html.od-app section:has(#odNote),',
-    'html.od-app body[data-device=phone]:is([data-mode=atlas],[data-mode=fracture]) #left:not(.open){transform:translateY(calc(100% + 140px))!important}',
     'html.od-app #mobnote,html.od-app ins.adsbygoogle,html.od-app .od-ad{display:none!important}'
   ].join('');
   (document.head || document.documentElement).appendChild(css);
