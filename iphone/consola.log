@@ -1,0 +1,20 @@
+2026-12-22 14:00:08.805 App[13833:44847] DiskCookieStorage changing policy from 2 to 0, cookie file: file:///Users/runner/Library/Developer/CoreSimulator/Devices/06AAB959-2B6C-4DF0-98E2-359877513300/data/Containers/Data/Application/C6198A87-E07A-47BF-8A3D-896C6CDAF85F/Library/Cookies/com.opendissect.app.binarycookies
+⚡️  Loading app at capacitor://localhost...
+SplashScreen.hideSplash: SplashScreen was automatically hidden after default timeout. You should call `SplashScreen.hide()` as soon as your web app is loaded (or increase the timeout). Read more at https://capacitorjs.com/docs/apis/splash-screen#hiding-the-splash-screen
+⚡️  To Native ->  App addListener 47139026
+⚡️  [log] - ODTEST {"listo":"0 s","plataforma":"ios","w":393,"h":852,"webgl":"WebGL 2.0","sat":""}
+⚡️  WebView loaded
+⚡️  To Native ->  SplashScreen hide 47139027
+⚡️  TO JS undefined
+⚡️  [log] - ODTEST {"paso":1,"ruta":"home","modo":"home","hash":"#home","fps":25,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Open Dissect Atlas d"}
+⚡️  [log] - ODTEST {"paso":2,"ruta":"atlas","modo":"atlasmenu","hash":"#atlas","fps":33,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Atlas de anatomía Cu"}
+⚡️  [log] - ODTEST {"paso":3,"ruta":"atlas-knee","modo":"atlas","hash":"#atlas-knee","fps":58,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO ← Todas las regiones"}
+⚡️  [log] - ODTEST {"paso":4,"ruta":"learn","modo":"learnlib","hash":"#learn","fps":39,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Aprender ★ Destacado"}
+⚡️  [log] - ODTEST {"paso":5,"ruta":"learn-chestinj","modo":"learn","hash":"#learn-chestinj","fps":61,"ancho_extra":0,"txt":" Language AUTO ← Todas las lecciones Un espacio que no es un espacio Atrás Sigui"}
+⚡️  [log] - ODTEST {"paso":6,"ruta":"fx","modo":"fractures","hash":"#fx","fps":48,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Guía de fracturas 5 "}
+⚡️  [log] - ODTEST {"paso":7,"ruta":"patients","modo":"patients","hash":"#patients","fps":45,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Explicárselo al paci"}
+⚡️  [log] - ODTEST {"paso":8,"ruta":"imaging","modo":"imaginglib","hash":"#imaging","fps":51,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Imagen Compartir Eco"}
+⚡️  [log] - ODTEST {"paso":9,"ruta":"atlas-knee-ct","modo":"atlas","hash":"#atlas-knee-ct","fps":54,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO TC RM Axial · 450 mm"}
+⚡️  [log] - ODTEST {"paso":10,"ruta":"home","modo":"home","hash":"#home","fps":54,"ancho_extra":0,"txt":" Anatomía Fracturas Aprender Imagen Pacientes Language AUTO Open Dissect Atlas d"}
+⚡️  [log] - ODTEST {"fin":1,"errores_vistos":"arriba"}
+com.opendissect.app: 13833

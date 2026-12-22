@@ -1,0 +1,48 @@
+Xcode 26.3
+Build version 17C529
+v22.24.0
+patient.js enlaces adaptados: 1
+patient_more.js enlaces adaptados: 1
+progress.js enlaces adaptados: 1
+www listo: 3889 archivos
+
+added 97 packages in 4s
+✔ Adding native Xcode project in ios in 18.81ms
+✔ add in 19.08ms
+✔ Copying web assets from www to ios/App/App/public in 1.55s
+✔ Creating capacitor.config.json in ios/App/App in 492.25μs
+✔ copy ios in 1.56s
+✔ Updating iOS plugins in 426.13μs
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 5 Capacitor plugins for ios:
+       @capacitor/app@8.1.3
+       @capacitor/browser@8.0.6
+       @capacitor/haptics@8.0.3
+       @capacitor/share@8.0.4
+       @capacitor/splash-screen@8.0.3
+✔ update ios in 12.55ms
+[success] ios platform added!
+Follow the Developer Workflow guide to get building:
+https://capacitorjs.com/docs/basics/workflow
+AppIcon-512@2x.png
+Contents.json
+/Users/runner/work/ASMR/ASMR/www/icons/icon-512.png
+  /Users/runner/work/ASMR/ASMR/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png
+✔ Copying web assets from www to ios/App/App/public in 945.72ms
+✔ Creating capacitor.config.json in ios/App/App in 1.23ms
+✔ copy ios in 955.92ms
+✔ Updating iOS plugins in 448.54μs
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 5 Capacitor plugins for ios:
+       @capacitor/app@8.1.3
+       @capacitor/browser@8.0.6
+       @capacitor/haptics@8.0.3
+       @capacitor/share@8.0.4
+       @capacitor/splash-screen@8.0.3
+✔ update ios in 17.88ms
+[info] Sync finished in 0.991s
+App
+App.xcodeproj
+CapApp-SPM

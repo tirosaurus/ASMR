@@ -1,0 +1,22 @@
+2026-12-22 14:05:40.753 App[21969:67734] DiskCookieStorage changing policy from 2 to 0, cookie file: file:///Users/runner/Library/Developer/CoreSimulator/Devices/54927F58-C033-43D9-B729-C51A55BD4AE9/data/Containers/Data/Application/7640E51C-EDBD-4C0E-8A92-2D07AD0D0DFC/Library/Cookies/com.opendissect.app.binarycookies
+⚡️  Loading app at capacitor://localhost...
+SplashScreen.hideSplash: SplashScreen was automatically hidden after default timeout. You should call `SplashScreen.hide()` as soon as your web app is loaded (or increase the timeout). Read more at https://capacitorjs.com/docs/apis/splash-screen#hiding-the-splash-screen
+⚡️  To Native ->  SystemBars hide 14992132
+⚡️  To Native ->  App addListener 14992133
+⚡️  WebView loaded
+⚡️  TO JS undefined
+⚡️  To Native ->  SplashScreen hide 14992134
+⚡️  TO JS undefined
+⚡️  [log] - ODTEST {"listo":"0.5 s","plataforma":"ios","w":1024,"h":1366,"webgl":"WebGL 2.0","sat":""}
+⚡️  [log] - ODTEST {"paso":1,"ruta":"home","modo":"home","hash":"#home","fps":10,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":2,"ruta":"atlas","modo":"atlasmenu","hash":"#atlas","fps":10,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":3,"ruta":"atlas-knee","modo":"atlas","hash":"#atlas-knee","fps":54,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":4,"ruta":"learn","modo":"learnlib","hash":"#learn","fps":26,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":5,"ruta":"learn-chestinj","modo":"learn","hash":"#learn-chestinj","fps":40,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":6,"ruta":"fx","modo":"fractures","hash":"#fx","fps":19,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":7,"ruta":"patients","modo":"patients","hash":"#patients","fps":17,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":8,"ruta":"imaging","modo":"imaginglib","hash":"#imaging","fps":38,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":9,"ruta":"atlas-knee-ct","modo":"atlas","hash":"#atlas-knee-ct","fps":12,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"paso":10,"ruta":"home","modo":"home","hash":"#home","fps":18,"ancho_extra":0,"txt":" OpenDissect ATLAS DE ANATOMÍA 3D Anatomía Fracturas Aprender Imagen Pacientes L"}
+⚡️  [log] - ODTEST {"fin":1,"errores_vistos":"arriba"}
+com.opendissect.app: 21969
