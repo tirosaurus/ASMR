@@ -1,0 +1,1 @@
+/* app: sin Analytics ni anuncios */window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){};window.ODConsent={open:function(){},get:function(){return"denied"}};

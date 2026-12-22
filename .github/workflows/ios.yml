@@ -1,0 +1,48 @@
+name: OpenDissect iOS
+on:
+  push:
+    branches: [opendissect-ios]
+permissions:
+  contents: write
+jobs:
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: |
+          mkdir -p out
+          { xcodebuild -version; node -v
+          python3 build_www.py --test
+          python3 - <<'P'
+          import json
+          c=json.load(open('capacitor.config.json')); c['loggingBehavior']='debug'
+          json.dump(c,open('capacitor.config.json','w'))
+          P
+          npm install --no-audit --no-fund
+          npx cap add ios
+          I=ios/App/App/Assets.xcassets/AppIcon.appiconset
+          ls $I
+          sips -z 1024 1024 www/icons/icon-512.png --out $I/AppIcon-512@2x.png
+          npx cap sync ios; ls ios/App; } 2>&1 | tee out/preparar.log
+      - name: Compilar para simulador
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO build 2>&1 | tee sim.full | tail -60 > out/compilar_sim.log
+      - name: Compilar para iPhone real (sin firmar)
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath dd2 CODE_SIGNING_ALLOWED=NO build 2>&1 | tail -40 > out/compilar_real.log
+          du -sh dd2/Build/Products/Release-iphoneos/App.app | tee -a out/compilar_real.log
+      - name: Probar iPhone
+        run: test/sim.sh dd/Build/Products/Debug-iphonesimulator/App.app 'iPhone 1[0-9] ?(Pro)? \(' iphone
+      - name: Probar iPad
+        run: test/sim.sh dd/Build/Products/Debug-iphonesimulator/App.app 'iPad (Air|\(A16)' ipad
+      - name: Guardar resultados
+        if: always()
+        run: |
+          [ -f sim.full ] && grep -E 'error:|BUILD' sim.full | head -40 > out/errores.txt || true
+          cd out && git init -q && git checkout -q -b opendissect-ios-resultados && git add -A
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "Resultados ${{ job.status }} ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" opendissect-ios-resultados

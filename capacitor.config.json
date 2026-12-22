@@ -1,0 +1,34 @@
+{
+	"appId": "com.opendissect.app",
+	"appName": "OpenDissect",
+	"webDir": "www",
+	"backgroundColor": "#ffffff",
+	"loggingBehavior": "none",
+	"ios": {
+		"contentInset": "never",
+		"scrollEnabled": true,
+		"limitsNavigationsToAppBoundDomains": false,
+		"preferredContentMode": "mobile",
+		"backgroundColor": "#ffffff"
+	},
+	"android": {
+		"backgroundColor": "#ffffff",
+		"allowMixedContent": false,
+		"captureInput": false,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 3000,
+			"launchAutoHide": true,
+			"backgroundColor": "#ffffff",
+			"showSpinner": false,
+			"androidScaleType": "CENTER_INSIDE"
+		},
+		"SystemBars": {
+			"insetsHandling": "native",
+			"initialViewportFitValueHint": "cover",
+			"style": "DEFAULT"
+		}
+	}
+}
