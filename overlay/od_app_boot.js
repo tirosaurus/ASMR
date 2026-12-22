@@ -13,6 +13,7 @@
   try { Object.defineProperty(navigator, 'standalone', { configurable: true, get: function () { return true; } }); } catch (e) {}  // ya es una app: nada de «instalar»
   try {
     localStorage.setItem('od-consent', 'denied');
+    localStorage.setItem('od-mobnote', '1');   // en la app sobra «version ligera, abrelo en un ordenador»
   } catch (e) {}
 
   var SITE = /^https?:\/\/(www\.)?opendissect\.com/i;
@@ -106,13 +107,18 @@
     'html.od-app #odCafe,html.od-app #odcafeAcct,html.od-app .odcafe,html.od-app #odSignup,',
     'html.od-app #eInstall,html.od-app .betatag,html.od-app #mAppr,html.od-app #mSurg,html.od-app .h4soon,html.od-app #acctMenu [data-a=acct],',
     'html.od-app #odSave,html.od-app #odPdf,html.od-app #odPrint,html.od-app #odGate,html.od-app section:has(#odNote),',
-    'html.od-app ins.adsbygoogle,html.od-app .od-ad{display:none!important}'
+    'html.od-app body[data-device=phone]:is([data-mode=atlas],[data-mode=fracture]) #left:not(.open){transform:translateY(calc(100% + 140px))!important}',
+    'html.od-app #mobnote,html.od-app ins.adsbygoogle,html.od-app .od-ad{display:none!important}'
   ].join('');
   (document.head || document.documentElement).appendChild(css);
 
   document.addEventListener('DOMContentLoaded', function () {
     var P = cap && cap.Plugins;
     if (!P) return;
+    // iPad: pantalla completa, para que el menu no quede debajo de la hora
+    if (platform === 'ios' && Math.min(screen.width, screen.height) >= 600 && cap.nativePromise) {
+      cap.nativePromise('SystemBars', 'hide', {}).catch(function (e) { console.warn('SystemBars', e && e.message); });
+    }
     // vibración suave al elegir una estructura
     var tries = 0;
     (function hook() {
